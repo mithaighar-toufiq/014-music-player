@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#014 Music Player — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg viewBox="0 0 64 64" aria-label="Music player logo"><circle cx="32" cy="32" r="27" fill="none" stroke="#e8a04c" stroke-width="4"/><circle cx="32" cy="32" r="9" fill="#e8a04c"/><circle cx="32" cy="32" r="3" fill="#191512"/></svg>
+<div><h1>#014 &nbsp;Music Player</h1><div class="sub">Intermediate &middot; Generated-tone playlist</div></div>
+</header>
+<main>
+<div class="notice">Every track is <strong>generated live with WebAudio</strong> in your browser — there are no audio files, downloads, or streaming. Track names are original labels for these generated melodies.</div>
+<section class="player">
+<div class="disc" id="disc"><div class="label" id="discLabel">TOUSI<br>TONES</div></div>
+<div>
+<div style="letter-spacing:2px;font-size:11px;color:#e8a04c">NOW PLAYING</div>
+<div id="nowTitle">—</div><div id="nowMeta">Pick a track or press play.</div>
+<canvas id="viz" width="560" height="74" aria-hidden="true"></canvas>
+<div class="seekrow"><span id="curTime">0:00</span><input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek"><span id="durTime">0:00</span></div>
+<div class="controls">
+<button class="ghost" id="prevBtn" aria-label="Previous track"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px"><rect x="4" y="4" width="3" height="16" fill="currentColor"/><path d="M20 4L9 12l11 8z" fill="currentColor"/></svg> Prev</button>
+<button id="playBtn"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg> Play</button>
+<button class="ghost" id="nextBtn" aria-label="Next track">Next <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px"><path d="M4 4l11 8-11 8z" fill="currentColor"/><rect x="17" y="4" width="3" height="16" fill="currentColor"/></svg></button>
+<button class="ghost" id="shuffleBtn" aria-pressed="false">Shuffle: off</button>
+<button class="ghost" id="repeatBtn" aria-pressed="false">Repeat: off</button>
+</div>
+<div class="volrow"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="70"><span id="volLabel">70%</span></div>
+<div id="msg" role="alert"></div>
+</div>
+</section>
+<section class="playlist" id="playlist" aria-label="Playlist"></section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
